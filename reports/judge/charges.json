@@ -1,0 +1,1010 @@
+{
+  "202612182134000688965118268d9d6DcnCFaTF": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16712,
+    "paid_units": 16712,
+    "wallet": "gpt"
+  },
+  "202612182134027403487718268d9d6tiHIln25": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18448,
+    "paid_units": 18448,
+    "wallet": "gpt"
+  },
+  "202612182134034457727018268d9d6TIJIs98H": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18548,
+    "paid_units": 18548,
+    "wallet": "gpt"
+  },
+  "202612182134034471333518268d9d6CFB5ZYGL": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17336,
+    "paid_units": 17336,
+    "wallet": "gpt"
+  },
+  "202612182134034486907588268d9d65LuZk80d": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18404,
+    "paid_units": 18404,
+    "wallet": "gpt"
+  },
+  "202612182134034619716798268d9d6mvQn7fQZ": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18068,
+    "paid_units": 18068,
+    "wallet": "gpt"
+  },
+  "202612182134034620001308268d9d6sTftbxoV": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18792,
+    "paid_units": 18792,
+    "wallet": "gpt"
+  },
+  "202612182134034623983258268d9d6BWjmVSmF": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17096,
+    "paid_units": 17096,
+    "wallet": "gpt"
+  },
+  "202612182134034722959008268d9d6QNbH229D": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18800,
+    "paid_units": 18800,
+    "wallet": "gpt"
+  },
+  "202612182134083563203358268d9d6n9y8NPuJ": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18260,
+    "paid_units": 18260,
+    "wallet": "gpt"
+  },
+  "202612182134083701201248268d9d6GFrpM6U4": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16552,
+    "paid_units": 16552,
+    "wallet": "gpt"
+  },
+  "202612182134083718414688268d9d6BQxHW9DK": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18508,
+    "paid_units": 18508,
+    "wallet": "gpt"
+  },
+  "202612182134083725355948268d9d6twMpO8pM": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18044,
+    "paid_units": 18044,
+    "wallet": "gpt"
+  },
+  "202612182134083728247048268d9d6vqxQcI6h": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17744,
+    "paid_units": 17744,
+    "wallet": "gpt"
+  },
+  "202612182134083732926628268d9d6PGvuhdNj": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17360,
+    "paid_units": 17360,
+    "wallet": "gpt"
+  },
+  "202612182134083737035678268d9d6SqP1sp6Y": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16756,
+    "paid_units": 16756,
+    "wallet": "gpt"
+  },
+  "202612182134083737524298268d9d6SjtKeVoD": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16920,
+    "paid_units": 16920,
+    "wallet": "gpt"
+  },
+  "202612182134151372710588268d9d62U5DlVRQ": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17816,
+    "paid_units": 17816,
+    "wallet": "gpt"
+  },
+  "202612182134151543821508268d9d6UJaP4x8r": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17924,
+    "paid_units": 17924,
+    "wallet": "gpt"
+  },
+  "202612182134151714631818268d9d6Vc2AUT53": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 19044,
+    "paid_units": 19044,
+    "wallet": "gpt"
+  },
+  "202612182134151724780688268d9d6KiJWfHGb": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18464,
+    "paid_units": 18464,
+    "wallet": "gpt"
+  },
+  "202612182134151725278608268d9d68b1n1jeT": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18816,
+    "paid_units": 18816,
+    "wallet": "gpt"
+  },
+  "202612182134151726751368268d9d6huRg7Lz9": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16536,
+    "paid_units": 16536,
+    "wallet": "gpt"
+  },
+  "202612182134151786617878268d9d6OoHHPHb3": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 19904,
+    "paid_units": 19904,
+    "wallet": "gpt"
+  },
+  "202612182134151795678608268d9d6BYLg3mYT": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17016,
+    "paid_units": 17016,
+    "wallet": "gpt"
+  },
+  "202612182134220071636368268d9d6wxHcuJb6": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 21360,
+    "paid_units": 21360,
+    "wallet": "gpt"
+  },
+  "202612182134220268012218268d9d6ch1vHPmS": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17524,
+    "paid_units": 17524,
+    "wallet": "gpt"
+  },
+  "202612182134220371788548268d9d6pATvOT7J": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17624,
+    "paid_units": 17624,
+    "wallet": "gpt"
+  },
+  "202612182134220371788848268d9d6jqqg4s35": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 19000,
+    "paid_units": 19000,
+    "wallet": "gpt"
+  },
+  "202612182134220445372468268d9d6HU2MHAOV": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18480,
+    "paid_units": 18480,
+    "wallet": "gpt"
+  },
+  "202612182134220445398568268d9d6q5IUHuYK": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17292,
+    "paid_units": 17292,
+    "wallet": "gpt"
+  },
+  "202612182134220499780478268d9d6wmpMsVGb": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17208,
+    "paid_units": 17208,
+    "wallet": "gpt"
+  },
+  "202612182134220499780678268d9d6AjBmIcGP": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17560,
+    "paid_units": 17560,
+    "wallet": "gpt"
+  },
+  "202612182134340271491328268d9d6sObkWko3": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18008,
+    "paid_units": 18008,
+    "wallet": "gpt"
+  },
+  "202612182134340435664288268d9d6HFbSLCkO": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18084,
+    "paid_units": 18084,
+    "wallet": "gpt"
+  },
+  "202612182134347145295558268d9d6iP5Uwz8k": {
+    "cached": 3840,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 2120,
+    "paid_units": 2120,
+    "wallet": "gpt"
+  },
+  "202612182134347233522518268d9d60jdO9G3h": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18772,
+    "paid_units": 18772,
+    "wallet": "gpt"
+  },
+  "202612182134347313846178268d9d6vb5QyQ6g": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16924,
+    "paid_units": 16924,
+    "wallet": "gpt"
+  },
+  "202612182134347326527048268d9d6u3ZeGcwd": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17244,
+    "paid_units": 17244,
+    "wallet": "gpt"
+  },
+  "202612182134347401558718268d9d6XmbwMQYX": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18552,
+    "paid_units": 18552,
+    "wallet": "gpt"
+  },
+  "202612182134347403105478268d9d6QS0tddMB": {
+    "cached": 4224,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 2393,
+    "paid_units": 2393,
+    "wallet": "gpt"
+  },
+  "202612182134416227714188268d9d6OihEVoFZ": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18516,
+    "paid_units": 18516,
+    "wallet": "gpt"
+  },
+  "202612182134416397749458268d9d6gvrhx15z": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18116,
+    "paid_units": 18116,
+    "wallet": "gpt"
+  },
+  "202612182134416398143178268d9d6Nm3wwNbA": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18296,
+    "paid_units": 18296,
+    "wallet": "gpt"
+  },
+  "202612182134416403434968268d9d6j67UTy49": {
+    "cached": 3840,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 2124,
+    "paid_units": 2124,
+    "wallet": "gpt"
+  },
+  "202612182134416404302408268d9d6RgGAGfRN": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17388,
+    "paid_units": 17388,
+    "wallet": "gpt"
+  },
+  "202612182134416412812918268d9d6AGtw1vCb": {
+    "cached": 3968,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 2282,
+    "paid_units": 2282,
+    "wallet": "gpt"
+  },
+  "202612182134416515703918268d9d6huSJjmLN": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17212,
+    "paid_units": 17212,
+    "wallet": "gpt"
+  },
+  "202612182134416516066828268d9d6s8x15J2a": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18448,
+    "paid_units": 18448,
+    "wallet": "gpt"
+  },
+  "202612182134475848676418268d9d6gRgWbCZX": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17712,
+    "paid_units": 17712,
+    "wallet": "gpt"
+  },
+  "202612182134476013741218268d9d6dYzkJbt2": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17824,
+    "paid_units": 17824,
+    "wallet": "gpt"
+  },
+  "202612182134476154313108268d9d6ZwxXfzfo": {
+    "cached": 4224,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 2853,
+    "paid_units": 2853,
+    "wallet": "gpt"
+  },
+  "202612182134476155720458268d9d6SHvy3dH6": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16860,
+    "paid_units": 16860,
+    "wallet": "gpt"
+  },
+  "202612182134476276283008268d9d6C5ooeJGm": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17752,
+    "paid_units": 17752,
+    "wallet": "gpt"
+  },
+  "202612182134476276295108268d9d6TFD3bKbt": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18712,
+    "paid_units": 18712,
+    "wallet": "gpt"
+  },
+  "202612182134476276705928268d9d6xjxyVKMS": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18264,
+    "paid_units": 18264,
+    "wallet": "gpt"
+  },
+  "202612182134476277298148268d9d6qpWs5UAV": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17944,
+    "paid_units": 17944,
+    "wallet": "gpt"
+  },
+  "202612182134539248467798268d9d62o8f6Bdi": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18784,
+    "paid_units": 18784,
+    "wallet": "gpt"
+  },
+  "202612182134539415827878268d9d6n12j7nyD": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16956,
+    "paid_units": 16956,
+    "wallet": "gpt"
+  },
+  "202612182134539415923478268d9d6B1dISjPF": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17536,
+    "paid_units": 17536,
+    "wallet": "gpt"
+  },
+  "202612182134539416436998268d9d60M2usdra": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17228,
+    "paid_units": 17228,
+    "wallet": "gpt"
+  },
+  "202612182134539421376978268d9d69gmWmJUC": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 20900,
+    "paid_units": 20900,
+    "wallet": "gpt"
+  },
+  "202612182134539425461128268d9d6pc8j0VZp": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17568,
+    "paid_units": 17568,
+    "wallet": "gpt"
+  },
+  "202612182134539525262918268d9d6q06Ppb0M": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17308,
+    "paid_units": 17308,
+    "wallet": "gpt"
+  },
+  "202612182134539529175458268d9d6uFSlzKU1": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16580,
+    "paid_units": 16580,
+    "wallet": "gpt"
+  },
+  "202612182135024441666338268d9d6LYgX7ZYz": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18172,
+    "paid_units": 18172,
+    "wallet": "gpt"
+  },
+  "202612182135024480774878268d9d63LGoinPm": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17604,
+    "paid_units": 17604,
+    "wallet": "gpt"
+  },
+  "202612182135024491577078268d9d6qVKU8M2U": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 16744,
+    "paid_units": 16744,
+    "wallet": "gpt"
+  },
+  "202612182135024528703548268d9d6IyVJadL2": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 18484,
+    "paid_units": 18484,
+    "wallet": "gpt"
+  },
+  "202612182135024600825508268d9d6FrpQN0XD": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17984,
+    "paid_units": 17984,
+    "wallet": "gpt"
+  },
+  "202612182135024605167778268d9d6oYVcJt9f": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 19116,
+    "paid_units": 19116,
+    "wallet": "gpt"
+  },
+  "202612182135031052892268268d9d6V1vyS7M9": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 17584,
+    "paid_units": 17584,
+    "wallet": "gpt"
+  },
+  "202612182135031167932118268d9d6RPtFUTAm": {
+    "cached": 0,
+    "file": "eval-baseline-20261218T183755Z.jsonl",
+    "model_units": 16984,
+    "paid_units": 16984,
+    "wallet": "gpt"
+  },
+  "202612182135065248231398268d9d6zYBw3QFY": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18520,
+    "paid_units": 18520,
+    "wallet": "gpt"
+  },
+  "202612182135065248747318268d9d6OQQp3jJG": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17324,
+    "paid_units": 17324,
+    "wallet": "gpt"
+  },
+  "202612182135065263910878268d9d6LQb7T08c": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18652,
+    "paid_units": 18652,
+    "wallet": "gpt"
+  },
+  "202612182135065390874268268d9d64G0BRFvt": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18168,
+    "paid_units": 18168,
+    "wallet": "gpt"
+  },
+  "202612182135065413438708268d9d6yzPpdkqf": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19044,
+    "paid_units": 19044,
+    "wallet": "gpt"
+  },
+  "202612182135065495476128268d9d6QHQQCf9n": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18556,
+    "paid_units": 18556,
+    "wallet": "gpt"
+  },
+  "202612182135065608976418268d9d6GPlanAwy": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18984,
+    "paid_units": 18984,
+    "wallet": "gpt"
+  },
+  "202612182135065609444538268d9d6ZWoxfpqz": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 16776,
+    "paid_units": 16776,
+    "wallet": "gpt"
+  },
+  "202612182135098874376218268d9d6c9AcauoE": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17400,
+    "paid_units": 17400,
+    "wallet": "gpt"
+  },
+  "202612182135098879647308268d9d6E21ZsFwg": {
+    "cached": 4096,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1863,
+    "paid_units": 1863,
+    "wallet": "gpt"
+  },
+  "202612182135098906675608268d9d6CgJquOtp": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 16844,
+    "paid_units": 16844,
+    "wallet": "gpt"
+  },
+  "202612182135098906906518268d9d6xtTIjza5": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18136,
+    "paid_units": 18136,
+    "wallet": "gpt"
+  },
+  "202612182135098933387298268d9d6Ogk50ZGS": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18732,
+    "paid_units": 18732,
+    "wallet": "gpt"
+  },
+  "202612182135098964688648268d9d6YJ8vrP4k": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17632,
+    "paid_units": 17632,
+    "wallet": "gpt"
+  },
+  "202612182135099011033668268d9d6SFyHNUFr": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18040,
+    "paid_units": 18040,
+    "wallet": "gpt"
+  },
+  "202612182135099011068768268d9d6vQsHbFI3": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17176,
+    "paid_units": 17176,
+    "wallet": "gpt"
+  },
+  "202612182135164616172168268d9d6Zrqe1nqG": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17872,
+    "paid_units": 17872,
+    "wallet": "gpt"
+  },
+  "202612182135164645667058268d9d6OD5YkiFg": {
+    "cached": 3840,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1988,
+    "paid_units": 1988,
+    "wallet": "gpt"
+  },
+  "202612182135164712590628268d9d6hL3rM0VK": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17708,
+    "paid_units": 17708,
+    "wallet": "gpt"
+  },
+  "202612182135164752193388268d9d6DXrnMfkU": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18344,
+    "paid_units": 18344,
+    "wallet": "gpt"
+  },
+  "202612182135164785262608268d9d683RLNDCr": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18532,
+    "paid_units": 18532,
+    "wallet": "gpt"
+  },
+  "202612182135164793419508268d9d68sjQCDIY": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17708,
+    "paid_units": 17708,
+    "wallet": "gpt"
+  },
+  "202612182135164794804268268d9d6ec7SsnsC": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18844,
+    "paid_units": 18844,
+    "wallet": "gpt"
+  },
+  "202612182135164845580038268d9d616YCCeAs": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17064,
+    "paid_units": 17064,
+    "wallet": "gpt"
+  },
+  "202612182135229343887668268d9d6sYsbEHmv": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18860,
+    "paid_units": 18860,
+    "wallet": "gpt"
+  },
+  "202612182135229347865608268d9d6ptEX8WoD": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17512,
+    "paid_units": 17512,
+    "wallet": "gpt"
+  },
+  "202612182135229376649678268d9d6ox5iqevg": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 20580,
+    "paid_units": 20580,
+    "wallet": "gpt"
+  },
+  "202612182135229384752578268d9d6WKWi66rU": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18612,
+    "paid_units": 18612,
+    "wallet": "gpt"
+  },
+  "202612182135229406245168268d9d61tCxeF7M": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17140,
+    "paid_units": 17140,
+    "wallet": "gpt"
+  },
+  "202612182135229431702408268d9d6eXjJVXEY": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17600,
+    "paid_units": 17600,
+    "wallet": "gpt"
+  },
+  "202612182135229431779908268d9d6JwwD43K0": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17724,
+    "paid_units": 17724,
+    "wallet": "gpt"
+  },
+  "202612182135229463069968268d9d6cnMN7Vly": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19128,
+    "paid_units": 19128,
+    "wallet": "gpt"
+  },
+  "202612182135288808582418268d9d6cHC28BBo": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18104,
+    "paid_units": 18104,
+    "wallet": "gpt"
+  },
+  "202612182135288825151228268d9d6AqgfV3EK": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17288,
+    "paid_units": 17288,
+    "wallet": "gpt"
+  },
+  "202612182135288998614828268d9d6XGvkGahL": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19252,
+    "paid_units": 19252,
+    "wallet": "gpt"
+  },
+  "202612182135289004580248268d9d6bzP6rLsE": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17812,
+    "paid_units": 17812,
+    "wallet": "gpt"
+  },
+  "202612182135289004920868268d9d6Nbe0SpD5": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18668,
+    "paid_units": 18668,
+    "wallet": "gpt"
+  },
+  "202612182135289028612338268d9d6LX7Kd5jN": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 16656,
+    "paid_units": 16656,
+    "wallet": "gpt"
+  },
+  "202612182135289036494628268d9d6FgBqoOZJ": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17684,
+    "paid_units": 17684,
+    "wallet": "gpt"
+  },
+  "202612182135289052944338268d9d66MdE5GUp": {
+    "cached": 4224,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1877,
+    "paid_units": 1877,
+    "wallet": "gpt"
+  },
+  "202612182135324432778308268d9d6fzDZhDHJ": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17316,
+    "paid_units": 17316,
+    "wallet": "gpt"
+  },
+  "202612182135324432778508268d9d6AP0Fwzi6": {
+    "cached": 4096,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1823,
+    "paid_units": 1823,
+    "wallet": "gpt"
+  },
+  "202612182135324440322888268d9d6nHgDsBzo": {
+    "cached": 3840,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 2184,
+    "paid_units": 2184,
+    "wallet": "gpt"
+  },
+  "202612182135324519722118268d9d6yoDUHMDp": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18656,
+    "paid_units": 18656,
+    "wallet": "gpt"
+  },
+  "202612182135324535419698268d9d6hmjG5ugA": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17716,
+    "paid_units": 17716,
+    "wallet": "gpt"
+  },
+  "202612182135324540227578268d9d6QL5G8XRG": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18460,
+    "paid_units": 18460,
+    "wallet": "gpt"
+  },
+  "202612182135324554832918268d9d6D4PgNB7q": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18544,
+    "paid_units": 18544,
+    "wallet": "gpt"
+  },
+  "202612182135324555005118268d9d64F77TKJQ": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19052,
+    "paid_units": 19052,
+    "wallet": "gpt"
+  },
+  "202612182135365006565568268d9d61bO8lUtK": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17084,
+    "paid_units": 17084,
+    "wallet": "gpt"
+  },
+  "202612182135365077609998268d9d6JzigHWut": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19004,
+    "paid_units": 19004,
+    "wallet": "gpt"
+  },
+  "202612182135365077751098268d9d6icqFmqZm": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17608,
+    "paid_units": 17608,
+    "wallet": "gpt"
+  },
+  "202612182135365078071108268d9d6biwIPcR1": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18032,
+    "paid_units": 18032,
+    "wallet": "gpt"
+  },
+  "202612182135365130367138268d9d6Ynp7Zx8q": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 20684,
+    "paid_units": 20684,
+    "wallet": "gpt"
+  },
+  "202612182135365149382048268d9d6ZqF3WPJE": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18704,
+    "paid_units": 18704,
+    "wallet": "gpt"
+  },
+  "202612182135365176465838268d9d6XcBjLy9f": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17160,
+    "paid_units": 17160,
+    "wallet": "gpt"
+  },
+  "202612182135365208697128268d9d6Wb1q1jKc": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17816,
+    "paid_units": 17816,
+    "wallet": "gpt"
+  },
+  "202612182135474603424938268d9d679ubDIUj": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17068,
+    "paid_units": 17068,
+    "wallet": "gpt"
+  },
+  "202612182135474740318988268d9d6mMaF0kdZ": {
+    "cached": 4224,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 2393,
+    "paid_units": 2393,
+    "wallet": "gpt"
+  },
+  "202612182135481492763638268d9d6KbQlMHtn": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18548,
+    "paid_units": 18548,
+    "wallet": "gpt"
+  },
+  "202612182135481493080348268d9d6zDDen6Sp": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 20816,
+    "paid_units": 20816,
+    "wallet": "gpt"
+  },
+  "202612182135481498723058268d9d6AvY2n01j": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17252,
+    "paid_units": 17252,
+    "wallet": "gpt"
+  },
+  "202612182135481561003658268d9d6tgxr8hPT": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17412,
+    "paid_units": 17412,
+    "wallet": "gpt"
+  },
+  "202612182135481655538848268d9d6xaMJ3Re8": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17448,
+    "paid_units": 17448,
+    "wallet": "gpt"
+  },
+  "202612182137271523130398268d9d6mGLWoLEm": {
+    "cached": 3840,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1968,
+    "paid_units": 1968,
+    "wallet": "gpt"
+  },
+  "202612182137300932139758268d9d67aU9I9wv": {
+    "cached": 4096,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 2199,
+    "paid_units": 2199,
+    "wallet": "gpt"
+  },
+  "202612182137307682024608268d9d6MCi3HsTn": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17044,
+    "paid_units": 17044,
+    "wallet": "gpt"
+  },
+  "202612182137307695779218268d9d6qPIkhYCo": {
+    "cached": 4224,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 1957,
+    "paid_units": 1957,
+    "wallet": "gpt"
+  },
+  "202612182137307884363978268d9d6kXWarg32": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 17724,
+    "paid_units": 17724,
+    "wallet": "gpt"
+  },
+  "202612182137308050899928268d9d6DbziOZaX": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18160,
+    "paid_units": 18160,
+    "wallet": "gpt"
+  },
+  "202612182137308190797798268d9d6mKcmrJwX": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 19036,
+    "paid_units": 19036,
+    "wallet": "gpt"
+  },
+  "202612182137308372054288268d9d687QiYesc": {
+    "cached": 0,
+    "file": "eval-candidate-20261218T184044Z.jsonl",
+    "model_units": 18568,
+    "paid_units": 18568,
+    "wallet": "gpt"
+  }
+}

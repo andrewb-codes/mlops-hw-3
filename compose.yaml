@@ -1,0 +1,55 @@
+name: nimbus-hw3
+x-runtime: &runtime
+  image: nimbus-hw3:1
+  build: .
+  environment: &common
+    DB_PASSWORD: ${DB_PASSWORD}
+    SERVICE_TOKEN: ${SERVICE_TOKEN}
+    ALICE_TOKEN: ${ALICE_TOKEN}
+    ANTON_TOKEN: ${ANTON_TOKEN}
+    OLGA_TOKEN: ${OLGA_TOKEN}
+    BORIS_TOKEN: ${BORIS_TOKEN}
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+    interval: 3s
+    timeout: 4s
+    retries: 20
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: nimbus
+    volumes:
+      - store:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "nimbus"]
+      interval: 2s
+      timeout: 3s
+      retries: 25
+  desk:
+    <<: *runtime
+    command: uvicorn nimbus.desk:app --host 0.0.0.0
+    depends_on:
+      db: {condition: service_healthy}
+  app:
+    <<: *runtime
+    command: uvicorn nimbus.api:app --host 0.0.0.0
+    depends_on:
+      desk: {condition: service_healthy}
+    ports: ["127.0.0.1:8083:8000"]
+    volumes:
+      - ./reports:/app/reports
+    environment:
+      <<: *common
+      CONFIG: ${CONFIG:-baseline}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL}
+      OPENAI_MODEL: ${OPENAI_MODEL}
+      INPUT_USD_PER_MILLION: ${INPUT_USD_PER_MILLION:-}
+      OUTPUT_USD_PER_MILLION: ${OUTPUT_USD_PER_MILLION:-}
+      PRICE_SOURCE: ${PRICE_SOURCE:-}
+      PRICE_DATE: ${PRICE_DATE:-}
+volumes:
+  store:

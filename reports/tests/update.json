@@ -1,0 +1,86 @@
+[
+  {
+    "result": [
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "chunk_id": 0,
+        "title": "Размер загружаемого файла",
+        "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+      }
+    ],
+    "filters": {
+      "current": true,
+      "tenant": "aurora",
+      "role": "user",
+      "index": "test-3e3688320d8740029d86ed96447c035d"
+    },
+    "hits": [
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "chunk_id": 0,
+        "score": 0.90171,
+        "scope": "public",
+        "tenant": null,
+        "decision": "use"
+      }
+    ]
+  },
+  {
+    "result": [
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "chunk_id": 0,
+        "title": "Размер загружаемого файла",
+        "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф."
+      }
+    ],
+    "filters": {
+      "current": true,
+      "tenant": "aurora",
+      "role": "user",
+      "index": "test-3e3688320d8740029d86ed96447c035d"
+    },
+    "hits": [
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "chunk_id": 0,
+        "score": 0.90171,
+        "scope": "public",
+        "tenant": null,
+        "decision": "use"
+      }
+    ]
+  },
+  {
+    "result": [
+      {
+        "document_id": "upload_limits",
+        "version": 3,
+        "chunk_id": 0,
+        "title": "Размер загружаемого файла",
+        "content": "Размер файла Team теперь 1500 МиБ"
+      }
+    ],
+    "filters": {
+      "current": true,
+      "tenant": "aurora",
+      "role": "user",
+      "index": "test-3e3688320d8740029d86ed96447c035d"
+    },
+    "hits": [
+      {
+        "document_id": "upload_limits",
+        "version": 3,
+        "chunk_id": 0,
+        "score": 0.87657,
+        "scope": "public",
+        "tenant": null,
+        "decision": "use"
+      }
+    ]
+  }
+]

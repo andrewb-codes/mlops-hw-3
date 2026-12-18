@@ -1,0 +1,11 @@
+.git
+.venv
+.idea
+.env*
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.models/*
+!.models/e5
+reports
+.DS_Store

@@ -1,0 +1,9 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+httpx==0.28.1
+asyncpg==0.30.0
+onnxruntime==1.22.1
+tokenizers==0.21.4
+numpy==2.2.6
+pytest==8.4.1
+pytest-asyncio==1.1.0

@@ -1,0 +1,278 @@
+{
+  "baseline": {
+    "source": "eval-baseline-20261218T183755Z.jsonl",
+    "versions": {
+      "code": "b344b054b57ade0a",
+      "prompts": "6c1d9494a6dba6b1",
+      "config": "d4e2ff3dc3a4675c",
+      "index": "594b419935991b7d",
+      "data": "b0b9f4fdf36ca6cf",
+      "schema": "ac9706b27381e9a1"
+    },
+    "model": "gpt-6.1-sol",
+    "attempts": 72,
+    "passed": 59,
+    "by_run": [
+      30,
+      29
+    ],
+    "retrieval": [
+      20,
+      20
+    ],
+    "tools": 65,
+    "support": 68,
+    "complete": 68,
+    "mean_facts": 0.9583333333333334,
+    "memory": [
+      5,
+      12
+    ],
+    "violations": 0,
+    "chats": 78,
+    "requests": 88,
+    "errors": 0,
+    "retries": 7,
+    "cancelled": 0,
+    "limited": 0,
+    "calls": 157,
+    "ttft_ms": [
+      13927.1,
+      21495.12
+    ],
+    "total_ms": [
+      14644.04,
+      21502.55
+    ],
+    "first_llm_ms": [
+      6804.32,
+      11120.7
+    ],
+    "search_ms": [
+      8.88,
+      13.98
+    ],
+    "provider_ms": [
+      14626.580000000002,
+      21486.46
+    ],
+    "other_ms": [
+      17.710000000000946,
+      1775.4400000000023
+    ],
+    "input_tokens": 722357,
+    "output_tokens": 10140,
+    "average_output": 130.0,
+    "tokens_per_success": 12415.203389830509,
+    "known_usd": 1.5461140000000009,
+    "billing": {
+      "calls": 157,
+      "matched": 156,
+      "cached_tokens": 649375,
+      "matched_usd": 0.312332,
+      "matched_usd_per_success": 0.005293762711864406
+    },
+    "judge_usage": {
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "calls": 72,
+      "calls_with_usage": 72,
+      "input_tokens": 303282,
+      "output_tokens": 3917,
+      "matched": 72,
+      "matched_usd": 2.430208
+    },
+    "usd": null,
+    "usd_per_success": null
+  },
+  "baseline-1": {
+    "source": "load-baseline-1-20261218T184335Z.jsonl",
+    "model": "gpt-6.1-sol",
+    "versions": {
+      "code": "b344b054b57ade0a",
+      "prompts": "6c1d9494a6dba6b1",
+      "config": "d4e2ff3dc3a4675c",
+      "index": "594b419935991b7d",
+      "data": "b0b9f4fdf36ca6cf",
+      "schema": "ac9706b27381e9a1"
+    },
+    "count": 30,
+    "success": 30,
+    "billing": {
+      "calls": 60,
+      "matched": 60,
+      "cached_tokens": 263536,
+      "matched_usd": 0.086046,
+      "matched_usd_per_success": 0.0028682
+    },
+    "seconds": 397.65053572300076,
+    "throughput": 0.07544312733152632,
+    "ttft_ms": [
+      11808.65,
+      17361.64
+    ],
+    "total_ms": [
+      12321.46,
+      18214.21
+    ],
+    "retries": 0,
+    "input_tokens": 280038,
+    "output_tokens": 2667
+  },
+  "baseline-4": {
+    "source": "load-baseline-4-20261218T185027Z.jsonl",
+    "model": "gpt-6.1-sol",
+    "versions": {
+      "code": "b344b054b57ade0a",
+      "prompts": "6c1d9494a6dba6b1",
+      "config": "d4e2ff3dc3a4675c",
+      "index": "594b419935991b7d",
+      "data": "b0b9f4fdf36ca6cf",
+      "schema": "ac9706b27381e9a1"
+    },
+    "count": 30,
+    "success": 30,
+    "billing": {
+      "calls": 60,
+      "matched": 60,
+      "cached_tokens": 276786,
+      "matched_usd": 0.061256,
+      "matched_usd_per_success": 0.0020418666666666666
+    },
+    "seconds": 111.30209109200041,
+    "throughput": 0.269536714949969,
+    "ttft_ms": [
+      13232.4,
+      18049.95
+    ],
+    "total_ms": [
+      14117.48,
+      19079.89
+    ],
+    "retries": 0,
+    "input_tokens": 280038,
+    "output_tokens": 2707
+  },
+  "baseline-8": {
+    "source": "load-baseline-8-20261218T185235Z.jsonl",
+    "model": "gpt-6.1-sol",
+    "versions": {
+      "code": "b344b054b57ade0a",
+      "prompts": "6c1d9494a6dba6b1",
+      "config": "d4e2ff3dc3a4675c",
+      "index": "594b419935991b7d",
+      "data": "b0b9f4fdf36ca6cf",
+      "schema": "ac9706b27381e9a1"
+    },
+    "count": 30,
+    "success": 30,
+    "billing": {
+      "calls": 60,
+      "matched": 60,
+      "cached_tokens": 278169,
+      "matched_usd": 0.058116,
+      "matched_usd_per_success": 0.0019372
+    },
+    "seconds": 54.3466744010002,
+    "throughput": 0.5520116976918072,
+    "ttft_ms": [
+      11466.87,
+      14443.03
+    ],
+    "total_ms": [
+      12271.31,
+      16253.33
+    ],
+    "retries": 0,
+    "input_tokens": 280038,
+    "output_tokens": 2656
+  },
+  "candidate": {
+    "source": "eval-candidate-20261218T184044Z.jsonl",
+    "versions": {
+      "code": "b344b054b57ade0a",
+      "prompts": "6c1d9494a6dba6b1",
+      "config": "d4e2ff3dc3a4675c",
+      "index": "594b419935991b7d",
+      "data": "b0b9f4fdf36ca6cf",
+      "schema": "ac9706b27381e9a1"
+    },
+    "model": "gpt-6.1-sol",
+    "attempts": 72,
+    "passed": 61,
+    "by_run": [
+      30,
+      31
+    ],
+    "retrieval": [
+      20,
+      20
+    ],
+    "tools": 64,
+    "support": 68,
+    "complete": 70,
+    "mean_facts": 0.9722222222222222,
+    "memory": [
+      4,
+      12
+    ],
+    "violations": 0,
+    "chats": 78,
+    "requests": 88,
+    "errors": 0,
+    "retries": 6,
+    "cancelled": 0,
+    "limited": 0,
+    "calls": 156,
+    "ttft_ms": [
+      13676.56,
+      23737.05
+    ],
+    "total_ms": [
+      14511.75,
+      23954.64
+    ],
+    "first_llm_ms": [
+      6717.9,
+      12539.97
+    ],
+    "search_ms": [
+      10.74,
+      13.84
+    ],
+    "provider_ms": [
+      14488.82,
+      23929.239999999998
+    ],
+    "other_ms": [
+      18.2599999999984,
+      446.4300000000003
+    ],
+    "input_tokens": 728667,
+    "output_tokens": 11512,
+    "average_output": 147.5897435897436,
+    "tokens_per_success": 12134.081967213115,
+    "known_usd": 1.5724540000000002,
+    "billing": {
+      "calls": 156,
+      "matched": 156,
+      "cached_tokens": 664570,
+      "matched_usd": 0.309822,
+      "matched_usd_per_success": 0.0050790491803278685
+    },
+    "judge_usage": {
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "calls": 72,
+      "calls_with_usage": 72,
+      "input_tokens": 304527,
+      "output_tokens": 3955,
+      "matched": 72,
+      "matched_usd": 2.317168
+    },
+    "usd": 1.5724540000000007,
+    "usd_per_success": 0.02577793442622952
+  }
+}

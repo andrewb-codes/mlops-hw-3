@@ -1,0 +1,17 @@
+[
+  {
+    "config": "baseline",
+    "id": "af12f812-b2d9-400a-9423-e39dd5687249",
+    "previous_messages": 0
+  },
+  {
+    "config": "candidate",
+    "id": "d643bac4-75ce-4df8-9a46-28feb8ca9c70",
+    "previous_messages": 2
+  },
+  {
+    "config": "baseline",
+    "id": "815f2814-0e16-4f06-8702-8bb753d68159",
+    "previous_messages": 4
+  }
+]

@@ -1,0 +1,31 @@
+[model]
+temperature = 0
+include_usage = true
+timeout = 35
+plan_tokens = 220
+reply_tokens = 380
+input_chars = 9200
+history_chars = 1800
+memory_chars = 1100
+
+[limits]
+seconds = 75
+http_timeout = 4
+attempts = 2
+backoff = 0.3
+parallel = 8
+model_calls = 4
+tools = 5
+output_tokens = 1200
+
+[search]
+encoder = "multilingual-e5-small@761b726d"
+chunk_chars = 390
+top_k = 4
+memories = 3
+
+[baseline]
+answer_prompt = "answer"
+
+[candidate]
+answer_prompt = "checked"

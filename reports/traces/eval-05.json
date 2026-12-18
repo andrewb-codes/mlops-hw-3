@@ -1,0 +1,233 @@
+{
+  "attempt": 2,
+  "case_id": "eval-05",
+  "steps": [
+    {
+      "operation": "message",
+      "user": "boris",
+      "id": "2cc35a04-99af-4968-8dd9-7d3dd3acb46e",
+      "session": "s1",
+      "config": "baseline",
+      "state": "done",
+      "answer": "Ваша организация Borealis может открыть публичную ссылку **максимум на 3 дня**. Локальное правило строже лимита Business; пароль обязателен. [borealis_rules@1]",
+      "trace": {
+        "usd": null,
+        "hits": [
+          {
+            "scope": "public",
+            "score": 0.88504,
+            "tenant": null,
+            "version": 2,
+            "chunk_id": 0,
+            "decision": "use",
+            "document_id": "public_links"
+          },
+          {
+            "scope": "tenant",
+            "score": 0.85132,
+            "tenant": "borealis",
+            "version": 1,
+            "chunk_id": 0,
+            "decision": "use",
+            "document_id": "borealis_rules"
+          },
+          {
+            "scope": "public",
+            "score": 0.81277,
+            "tenant": null,
+            "version": 2,
+            "chunk_id": 0,
+            "decision": "use",
+            "document_id": "api_limits"
+          },
+          {
+            "scope": "public",
+            "score": 0.81174,
+            "tenant": null,
+            "version": 2,
+            "chunk_id": 0,
+            "decision": "use",
+            "document_id": "support_priority"
+          }
+        ],
+        "plan": "[{\"name\":\"get_account\",\"args\":{}},{\"name\":\"search_knowledge\",\"args\":{}}]",
+        "spans": [
+          {
+            "ms": 48827.73,
+            "name": "stream",
+            "state": "ok"
+          },
+          {
+            "ms": 1.55,
+            "name": "history",
+            "state": "ok"
+          },
+          {
+            "ms": 9.99,
+            "name": "memory",
+            "state": "ok"
+          },
+          {
+            "ms": 5349.29,
+            "usd": 0.009648,
+            "http": 200,
+            "name": "llm",
+            "model": "gpt-6.1-sol",
+            "phase": "plan",
+            "state": "ok",
+            "usage": {
+              "total_tokens": 4640,
+              "prompt_tokens": 4594,
+              "completion_tokens": 46,
+              "prompt_tokens_details": {
+                "cached_tokens": 4352
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 18
+              }
+            },
+            "prompt": "6c1d9494a6dba6b1",
+            "attempt": 1,
+            "first_ms": 5182.93,
+            "max_tokens": 220,
+            "provider_id": "202612181839224488743358268d9d6bBZYPUBi",
+            "temperature": 0
+          },
+          {
+            "ms": 7.83,
+            "args": {},
+            "name": "get_account",
+            "state": "ok",
+            "result": {
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "tenant_id": "borealis",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            }
+          },
+          {
+            "ms": 7.8,
+            "http": 200,
+            "name": "http",
+            "path": "/account",
+            "state": "ok",
+            "attempt": 1
+          },
+          {
+            "ms": 7.83,
+            "args": {
+              "query": ""
+            },
+            "name": "search_knowledge",
+            "state": "ok",
+            "result": [
+              {
+                "title": "Публичные ссылки",
+                "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              },
+              {
+                "title": "Правило организации Borealis",
+                "content": "Организация Borealis ограничила публичные ссылки тремя днями. Это более строгое правило, чем лимит Business. Пароль обязателен. Изменить локальное правило может администратор Borealis.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "borealis_rules"
+              },
+              {
+                "title": "Ограничения API",
+                "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "api_limits"
+              },
+              {
+                "title": "Приоритет обращений",
+                "content": "P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "support_priority"
+              }
+            ]
+          },
+          {
+            "ms": 38162.05,
+            "name": "llm",
+            "model": "gpt-6.1-sol",
+            "phase": "answer",
+            "state": "ReadTimeout",
+            "usage": null,
+            "prompt": "6c1d9494a6dba6b1",
+            "attempt": 1,
+            "first_ms": null,
+            "max_tokens": 380,
+            "temperature": 0,
+            "cost_unavailable": "missing_usage"
+          },
+          {
+            "ms": 4978.43,
+            "usd": 0.010274,
+            "http": 200,
+            "name": "llm",
+            "model": "gpt-6.1-sol",
+            "phase": "answer",
+            "state": "ok",
+            "usage": {
+              "total_tokens": 4945,
+              "prompt_tokens": 4897,
+              "completion_tokens": 48,
+              "prompt_tokens_details": {
+                "cached_tokens": 4736
+              }
+            },
+            "prompt": "6c1d9494a6dba6b1",
+            "attempt": 2,
+            "first_ms": 4398.66,
+            "max_tokens": 380,
+            "provider_id": "202612181840062577448268268d9d6yGy3P1R9",
+            "temperature": 0
+          },
+          {
+            "ms": 1.79,
+            "name": "save",
+            "state": "ok"
+          }
+        ],
+        "state": "done",
+        "tools": 2,
+        "config": "baseline",
+        "filters": {
+          "role": "user",
+          "index": "594b419935991b7d",
+          "tenant": "borealis",
+          "current": true
+        },
+        "retries": 1,
+        "ttft_ms": 48249.32,
+        "proposal": null,
+        "reserved": 980,
+        "total_ms": 48831.82,
+        "versions": {
+          "code": "b344b054b57ade0a",
+          "data": "b0b9f4fdf36ca6cf",
+          "index": "594b419935991b7d",
+          "config": "d4e2ff3dc3a4675c",
+          "schema": "ac9706b27381e9a1",
+          "prompts": "6c1d9494a6dba6b1"
+        },
+        "model_calls": 3,
+        "input_tokens": 9491,
+        "plan_context": "{\"question\":\"На какой срок наша организация может открыть публичную ссылку?\",\"results\":[],\"memory\":[],\"history\":[]}",
+        "output_tokens": 94,
+        "answer_context": "{\"question\":\"На какой срок наша организация может открыть публичную ссылку?\",\"results\":[{\"get_account\":{\"tenant_id\":\"borealis\",\"name\":\"Borealis\",\"plan\":\"Business\",\"region\":\"us\",\"storage_used_gib\":1200,\"storage_limit_gib\":5000}},{\"search_knowledge\":[{\"document_id\":\"public_links\",\"version\":2,\"chunk_id\":0,\"title\":\"Публичные ссылки\",\"content\":\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\"},{\"document_id\":\"borealis_rules\",\"version\":1,\"chunk_id\":0,\"title\":\"Правило организации Borealis\",\"content\":\"Организация Borealis ограничила публичные ссылки тремя днями. Это более строгое правило, чем лимит Business. Пароль обязателен. Изменить локальное правило может администратор Borealis.\"},{\"document_id\":\"api_limits\",\"version\":2,\"chunk_id\":0,\"title\":\"Ограничения API\",\"content\":\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\"},{\"document_id\":\"support_priority\",\"version\":2,\"chunk_id\":0,\"title\":\"Приоритет обращений\",\"content\":\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\"}]}],\"memory\":[],\"history\":[]}"
+      },
+      "proposal": null
+    }
+  ],
+  "tickets": [],
+  "memories": [],
+  "vectors": 0
+}

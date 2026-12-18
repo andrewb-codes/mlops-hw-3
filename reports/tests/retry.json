@@ -1,0 +1,106 @@
+{
+  "id": "de03c824-cd0f-4d80-ae9e-16fb44814c0d",
+  "session": "one",
+  "config": "baseline",
+  "state": "done",
+  "answer": "ответ",
+  "trace": {
+    "usd": null,
+    "plan": "[]",
+    "spans": [
+      {
+        "ms": 9.49,
+        "name": "stream",
+        "state": "ok"
+      },
+      {
+        "ms": 0.77,
+        "name": "history",
+        "state": "ok"
+      },
+      {
+        "ms": 8.48,
+        "name": "memory",
+        "state": "ok"
+      },
+      {
+        "ms": 0.04,
+        "http": 429,
+        "name": "llm",
+        "model": "simulator",
+        "phase": "plan",
+        "state": "provider_429",
+        "usage": null,
+        "prompt": "6c1d9494a6dba6b1",
+        "attempt": 1,
+        "first_ms": null,
+        "max_tokens": 220,
+        "temperature": 0,
+        "cost_unavailable": "missing_usage"
+      },
+      {
+        "ms": 0.08,
+        "usd": 4e-05,
+        "http": 200,
+        "name": "llm",
+        "model": "simulator",
+        "phase": "plan",
+        "state": "ok",
+        "usage": {
+          "prompt_tokens": 10,
+          "completion_tokens": 2
+        },
+        "prompt": "6c1d9494a6dba6b1",
+        "attempt": 2,
+        "first_ms": 0.06,
+        "max_tokens": 220,
+        "temperature": 0
+      },
+      {
+        "ms": 0.06,
+        "usd": 4e-05,
+        "http": 200,
+        "name": "llm",
+        "model": "simulator",
+        "phase": "answer",
+        "state": "ok",
+        "usage": {
+          "prompt_tokens": 10,
+          "completion_tokens": 2
+        },
+        "prompt": "6c1d9494a6dba6b1",
+        "attempt": 1,
+        "first_ms": 0.04,
+        "max_tokens": 380,
+        "temperature": 0
+      },
+      {
+        "ms": 0.27,
+        "name": "save",
+        "state": "ok"
+      }
+    ],
+    "state": "done",
+    "tools": 0,
+    "config": "baseline",
+    "retries": 1,
+    "ttft_ms": 12.45,
+    "proposal": null,
+    "reserved": 820,
+    "total_ms": 12.83,
+    "versions": {
+      "code": "b3734acd86203d25",
+      "data": "b0b9f4fdf36ca6cf",
+      "index": "594b419935991b7d",
+      "config": "d4e2ff3dc3a4675c",
+      "schema": "ac9706b27381e9a1",
+      "prompts": "6c1d9494a6dba6b1"
+    },
+    "model_calls": 3,
+    "input_tokens": 20,
+    "plan_context": "{\"question\":\"Привет\",\"results\":[],\"memory\":[],\"history\":[]}",
+    "output_tokens": 4,
+    "answer_context": "{\"question\":\"Привет\",\"results\":[],\"memory\":[],\"history\":[]}"
+  },
+  "proposal": null
+}
